@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "artist-portrait",
+      "description": "Professional portrait of the artist",
+      "imageUrl": "https://images.unsplash.com/photo-1745165549821-7382d2e740d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhcnRpc3QlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzE4Njg3NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "artist portrait"
+    },
+    {
+      "id": "work-lettering-1",
+      "description": "Intricate hand-lettering project",
+      "imageUrl": "https://images.unsplash.com/photo-1584473457431-cf7e9d172714?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGFuZCUyMGxldHRlcmluZ3xlbnwwfHx8fDE3NzE4Nzg2NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hand lettering"
+    },
+    {
+      "id": "work-mural-1",
+      "description": "Large scale colorful wall mural",
+      "imageUrl": "https://images.unsplash.com/photo-1654939022892-0d9d0e5db99c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3YWxsJTIwbXVyYWx8ZW58MHx8fHwxNzcxODc4NjQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wall mural"
+    },
+    {
+      "id": "work-food-1",
+      "description": "Creative food styling and art",
+      "imageUrl": "https://images.unsplash.com/photo-1697898108745-bd718dcf41b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Zm9vZCUyMGFydHxlbnwwfHx8fDE3NzE4Nzg2NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "food art"
+    },
+    {
+      "id": "work-lettering-2",
+      "description": "Typography design for a brand",
+      "imageUrl": "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0eXBvZ3JhcGh5JTIwZGVzaWdufGVufDB8fHx8MTc3MTgxNTI3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "typography design"
+    },
+    {
+      "id": "work-mural-2",
+      "description": "Outdoor street art project",
+      "imageUrl": "https://images.unsplash.com/photo-1583407723467-9b2d22504831?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzdHJlZXQlMjBhcnR8ZW58MHx8fHwxNzcxODc2MjQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "street art"
+    },
+    {
+      "id": "work-food-2",
+      "description": "Geometric food arrangement",
+      "imageUrl": "https://images.unsplash.com/photo-1724477271249-6bf04c50c74c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjcmVhdGl2ZSUyMGZvb2R8ZW58MHx8fHwxNzcxODc4NjQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "creative food"
+    }
+  ]
 }
